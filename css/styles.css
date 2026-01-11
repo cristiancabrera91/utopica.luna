@@ -1,0 +1,39 @@
+/* Color de fondo suave tipo "papel" o natural */
+body {
+    background-color: #e28fd4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Color tierra para el título principal */
+h1 {
+    color: #4b6e11;
+    font-weight: bold;
+}
+
+/* Sombra suave para las tarjetas (efecto flotante) */
+.card {
+    border: none; /* Sacamos el borde gris por defecto */
+    box-shadow: 0 4px 8px rgba(247, 19, 160, 0.1);
+    transition: transform 0.2s;
+}
+
+/* Efecto al pasar el mouse por encima de un producto */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Encabezado del carrito */
+.card-header {
+    background-color: #329b40;
+    color: rgb(250, 248, 248);
+}
+
+/* Ajuste para el botón de vaciar */
+#btn-vaciar {
+    margin-top: 10px;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover; /* Recorta la imagen para que encaje sin deformarse */
+}
