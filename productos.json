@@ -1,0 +1,6 @@
+[
+    { "id": 1, "nombre": "Amatista (Cristal)", "precio": 1500, "img": "./img/amatista.png" },
+    { "id": 2, "nombre": "Incienso de Sándalo", "precio": 500, "img": "./img/sandalo.png" },
+    { "id": 3, "nombre": "Vela de Soja", "precio": 1200, "img": "./img/velasoja.png" },
+    { "id": 4, "nombre": "Palo Santo (Pack)", "precio": 800, "img": "./img/palosanto.png" }
+]
